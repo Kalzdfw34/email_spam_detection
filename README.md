@@ -3,7 +3,10 @@
 An NLP-based project that classifies emails as **spam** or **ham** (not spam). Text is cleaned and processed with spaCy and NLTK, converted into features with CountVectorizer, and classified with machine learning models. The trained model is served through a FastAPI backend.
 
 ## Dataset
-- Source: [Spam-Ham-Detection Dataset Kaggle / UCI]
+- Source: [Spam Emails dataset on Kaggle](https://www.kaggle.com/datasets/abdallahwagih/spam-emails) (`spam.csv`)
+- Columns: `Category` (ham/spam label) and `Message` (text)
+- Size: [rows from Step 1] samples, about 87% ham and 13% spam
+- Test set: 1,115 samples (149 spam, 966 ham)
 
 ## Approach
 1. Text preprocessing (NLP): lowercasing, tokenization, stop-word removal, lemmatization using spaCy and NLTK
