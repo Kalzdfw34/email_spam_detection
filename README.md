@@ -30,18 +30,35 @@ Confusion matrix:
 
 
 ## How to Run
+
 1. Clone the repository:
-   git clone https://github.com/Kalzdfw34/email_spam_detection.git
-   cd email_spam_detection
+```bash
+git clone https://github.com/Kalzdfw34/email_spam_detection.git
+cd email_spam_detection
+```
+
 2. Create and activate a virtual environment:
-   python -m venv .venv
-   .venv\Scripts\activate
+```bash
+python -m venv .venv
+.venv\Scripts\activate
+```
+
 3. Install dependencies:
-   pip install -r requirements.txt
-4. Download the spaCy model and NLTK data [python -m spacy download en_core_web_sm]
+```bash
+pip install -r requirements.txt
+```
+
+4. Download the spaCy model and NLTK data:
+```bash
+python -m spacy download en_core_web_sm
+```
+
 5. Run the API:
-   uvicorn src.api.app:app --reload
-6. Open http://127.0.0.1:8000/docs to test the API.
+```bash
+uvicorn src.api.app:app --reload
+```
+
+6. Open http://127.0.0.1:8000/docs in your browser to test the API.
 
 ## Tech Stack
 - NLP: spaCy, NLTK, CountVectorizer
