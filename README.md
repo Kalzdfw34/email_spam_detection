@@ -19,7 +19,7 @@ Evaluated on a held-out test set of 1,115 emails (149 spam, 966 ham).
 
 | Model | Accuracy | Spam Precision | Spam Recall | Spam F1 | Macro F1 |
 |-------|----------|----------------|-------------|---------|----------|
-| | 0.98 | 0.94 | 0.89 | 0.92 | 0.95 |
+| Multinomial Naive Bayes | 0.98 | 0.94 | 0.89 | 0.92 | 0.95 |
 
 Confusion matrix:
 |  | Predicted spam | Predicted ham |
