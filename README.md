@@ -5,7 +5,7 @@ An NLP-based project that classifies emails as **spam** or **ham** (not spam). T
 ## Dataset
 - Source: [Spam Emails dataset on Kaggle](https://www.kaggle.com/datasets/abdallahwagih/spam-emails) (`spam.csv`)
 - Columns: `Category` (ham/spam label) and `Message` (text)
-- Size: [rows from Step 1] samples, about 87% ham and 13% spam
+- Size: 5,572 messages (5,157 unique), about 87% ham and 13% spam
 - Test set: 1,115 samples (149 spam, 966 ham)
 
 ## Approach
